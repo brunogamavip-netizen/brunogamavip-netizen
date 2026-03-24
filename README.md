@@ -1,16 +1,18 @@
 ## Hi there 👋
 
-<!--
-**brunogamavip-netizen/brunogamavip-netizen** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Bruno Gama
 
-Here are some ideas to get you started:
+Profissional em transição de carreira para a área de desenvolvimento, atualmente estudante de programação pelo Dev Club. Já concluí HTML e CSS e sigo evoluindo com novas tecnologias no desenvolvimento web.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Possuo 13 anos de experiência em suporte técnico em tecnologia, desenvolvendo habilidades sólidas em resolução de problemas, atendimento ao cliente e pensamento analítico — competências que hoje aplico na minha jornada como desenvolvedor.
+
+🚀 Em busca da primeira oportunidade na área para contribuir com projetos reais e continuar evoluindo constantemente.
+
+
+
+<a href="https://github.com/anuraghazra/github-readme-stats">
+  <img height=200 align="center" src="https://github-readme-stats.vercel.app/api?username=brunogamavip-netizen" />
+</a>
+<a href="https://github.com/anuraghazra/convoychat">
+  <img height=200 align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=brunogamavip-netizen&layout=compact&langs_count=8&card_width=320" />
+</a>
